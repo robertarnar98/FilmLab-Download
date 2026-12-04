@@ -4,7 +4,7 @@ A RAW converter with film emulation for the Mac. Open a CR3, ARW, NEF, RAF or DN
 
 ## Watch the 1-minute tour
 
-https://github.com/user-attachments/assets/5b7ee2e3-0042-4083-b492-8fe1a806ec99
+https://github.com/user-attachments/assets/e408bc38-3f2e-4194-9f57-0fe1fff412b4
 
 ## Download
 
